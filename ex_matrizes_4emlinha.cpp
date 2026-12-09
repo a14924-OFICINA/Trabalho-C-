@@ -17,7 +17,7 @@ bool ganhouJogo(int &quemGanhou, string arr[LINHAS][COLUNAS]);
 
 int main() {
     string tabuleiro[LINHAS][COLUNAS];
-    int quemJoga=1; // 1-X - 1º jogar // 2-O - 2ºjogar !
+    int quemJoga=1; // 1-X - 1ï¿½ jogar // 2-O - 2ï¿½jogar !
     int quemGanhou=0;
     int colunaJogar = 0;
     bool jogou = false;
@@ -86,7 +86,7 @@ int pedePecaJogador() {
     } else if (col <= 0) {
         cout << "\nColuna invalida.\n";
     } else {
-        cout << "\nColuna " << col << " escolhida.\n"
+        cout << "\nColuna " << col << " escolhida.\n";
     }
 
     return 0;
