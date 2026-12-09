@@ -22,7 +22,7 @@ int main() {
             multiplicacao = multiplicacao * numeros;
         } 
 
-        cout << "O resultado da multiplicação de todos os numeros entre o " << numero << " e o 0 é:" << multiplicacao << endl;
+        cout << "O resultado da multiplicação de todos os numeros entre o " << numero << " e o 0 é: " << multiplicacao << endl;
 
 
     return 0;
